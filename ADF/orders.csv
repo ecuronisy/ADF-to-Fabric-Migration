@@ -1,7 +1,0 @@
-order_id,order_date,customer_id,product_id,quantity,status
-O1001,2026-10-01,C001,P01,1,completed
-O1002,2026-10-02,C002,P02,2,completed
-O1003,2026-10-02,C003,P03,1,cancelled
-O1004,2026-10-03,C001,P04,3,completed
-O1005,2026-10-04,C004,P05,2,completed
-O1006,2026-10-05,C999,P02,1,completed

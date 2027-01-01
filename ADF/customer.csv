@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,city,signup_date
+C001, Ana ,Garcia,ana.garcia@email.com,Miami,2026-01-15
+C002,Carlos,Lopez,carlos.lopez@email.com,Madrid,2026-02-20
+C003,Elena,Martinez,,Miami,2026-03-10
+C004,David,Fernandez,david.f@email.com,New York,2026-04-05
+C001, Ana ,Garcia,ana.garcia@email.com,Miami,2026-01-15

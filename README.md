@@ -22,7 +22,7 @@ Native **Microsoft Fabric** project implementing a **Medallion Architecture (Bro
 ---
 
 ### Workspace Overview
-![Fabric Workspace Overview](docs/workspace-overview.png)
+![Fabric Workspace Overview](docs/workspace-overview.PNG)
 
 ## Data Quality Rules (Silver Layer — `nb_bronze_to_silver`)
 * **`dbo.customers`**: Deduplicates by `customer_id`, normalizes empty `email` strings to `NULL`, and casts `signup_date` to `DATE`.

@@ -21,6 +21,9 @@ Native **Microsoft Fabric** project implementing a **Medallion Architecture (Bro
 
 ---
 
+### Workspace Overview
+![Fabric Workspace Overview](docs/workspace-overview.png)
+
 ## Data Quality Rules (Silver Layer — `nb_bronze_to_silver`)
 * **`dbo.customers`**: Deduplicates by `customer_id`, normalizes empty `email` strings to `NULL`, and casts `signup_date` to `DATE`.
 * **`dbo.products`**: Casts `unit_price` to `DOUBLE`, deduplicates by `product_id`, and flags invalid prices with `is_valid_price` (`unit_price > 0`).

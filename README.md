@@ -59,6 +59,8 @@ Silver tables are read directly from the lakehouse catalog (`spark.table("lh_sil
 ---
 
 ## How to Reproduce
+**Prerequisite:** An active Microsoft Fabric workspace (with a Fabric trial or paid capacity enabled).
+
 1. **Create a Microsoft Fabric Workspace** and provision three Lakehouses: `lh_bronze`, `lh_silver`, and `lh_gold`.
 2. **Ingest Raw Data (Bronze):**
    * Create the pipeline `pl_ingest_bronze` using a `ForEach` activity wrapping a `Copy data` activity pointing to the CSV files in `data/`.
